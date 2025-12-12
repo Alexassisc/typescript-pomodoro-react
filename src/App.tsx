@@ -3,8 +3,13 @@ import { PomodoroTimer } from './components/pomodoro-timer';
 
 function App(): JSX.Element {
   return (
-    <div className="App">
-      <PomodoroTimer defaultPomodotoTime={120} />
+    <div className="container">
+      <PomodoroTimer
+        pomodoroTime={1500}
+        shortRestTime={300}
+        LongRestTime={900}
+        cycles={4}
+      />
     </div>
   );
 }
