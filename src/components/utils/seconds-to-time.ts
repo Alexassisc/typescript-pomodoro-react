@@ -1,7 +1,9 @@
-export function secondstoMinutes(seconds: number): string {
-  const zeroLeft = (n: number): string =>
-    Math.floor(n).toString().padStart(2, '0');
-  const min = zeroLeft(seconds / 60);
-  const sec = zeroLeft(seconds % 60);
-  return `${min}:${sec}`;
+import { zeroLeft } from './zero-left';
+
+export function secondsToTime(seconds: number): string {
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  const secs = seconds % 60;
+
+  return `${zeroLeft(hours)}:${zeroLeft(minutes)}:${zeroLeft(secs)}`;
 }

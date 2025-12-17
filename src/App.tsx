@@ -8,7 +8,7 @@ function App(): JSX.Element {
         pomodoroTime={1500}
         shortRestTime={300}
         LongRestTime={900}
-        cycles={4}
+        cyclesQtdManager={4}
       />
     </div>
   );
